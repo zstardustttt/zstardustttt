@@ -1,8 +1,6 @@
-## Hi there 👋
+# КРЫЖОВНИК
 
 **zstardustttt/zstardustttt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-#  крыжовник
 
 Here are some ideas to get you started:
 
